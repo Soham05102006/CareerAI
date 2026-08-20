@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-white font-sans antialiased min-h-screen overflow-x-hidden;
+    background-image: 
+      radial-gradient(circle at 15% 50%, rgba(124, 58, 237, 0.08), transparent 25%),
+      radial-gradient(circle at 85% 30%, rgba(99, 102, 241, 0.08), transparent 25%);
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-[#0f1423]/80 backdrop-blur-xl border border-white/5 shadow-xl;
+  }
+  
+  .glass-input {
+    @apply bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder:text-gray-500 focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/50 transition-all;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary to-primary-light hover:from-primary-light hover:to-primary text-white font-medium py-3 px-4 rounded-lg shadow-lg shadow-primary/25 transition-all transform hover:-translate-y-0.5 active:translate-y-0 flex justify-center items-center gap-2;
+  }
+  
+  .btn-google {
+    @apply bg-white hover:bg-gray-50 text-gray-900 font-medium py-3 px-4 rounded-lg shadow-md transition-all flex justify-center items-center gap-2 border border-gray-200;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070B14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F2937;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #374151;
+}
